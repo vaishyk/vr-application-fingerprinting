@@ -6,7 +6,9 @@
 
 ## Overview
 
-This research investigates privacy risks in virtual reality (VR) systems by examining whether applications running on a VR headset can be identified through encrypted network traffic analysis. Using machine learning, this work explores how network traffic characteristics can be leveraged to fingerprint VR applications, even when the contents of network communications are encrypted.
+This research investigates privacy risks in virtual reality (VR) systems by examining whether applications running on a VR headset can be identified through encrypted network traffic analysis. 
+
+Using machine learning, this work explores how network traffic characteristics can be leveraged to fingerprint VR applications, even when the contents of network communications are encrypted.
 
 ## Technical Report
 
